@@ -1,0 +1,86 @@
+═══════════════════════════════════════════════════════════════
+  GUIDE DE DÉMARRAGE RAPIDE - CCO HUB
+═══════════════════════════════════════════════════════════════
+
+📍 OÙ SE TROUVE VOTRE PROJET ?
+───────────────────────────────────────────────────────────────
+C:\Users\fmanneci\Downloads\communication-hub
+
+Le dossier s'appelle "communication-hub" mais le contenu est 
+pour "CCO Hub" - c'est normal !
+
+
+📋 ÉTAPES POUR DÉMARRER (5 MINUTES)
+───────────────────────────────────────────────────────────────
+
+ÉTAPE 1 : Installer Node.js (si pas déjà fait)
+   → Allez sur https://nodejs.org/
+   → Téléchargez la version LTS
+   → Installez et redémarrez votre ordinateur
+
+ÉTAPE 2 : Ouvrir PowerShell dans le dossier du projet
+   → Ouvrez l'Explorateur de fichiers
+   → Allez dans : C:\Users\fmanneci\Downloads\communication-hub
+   → Dans la barre d'adresse, tapez : powershell
+   → Appuyez sur Entrée
+
+ÉTAPE 3 : Créer le fichier .env
+   → Ouvrez le Bloc-notes
+   → Copiez ce contenu :
+   
+   PORT=3000
+   JWT_SECRET=cco-hub-secret-key-2024-change-this-in-production
+   ADMIN_PASSWORD=admin123
+   
+   → Fichier → Enregistrer sous
+   → Nom : .env (avec le point !)
+   → Type : "Tous les fichiers"
+   → Enregistrez dans le dossier communication-hub
+
+ÉTAPE 4 : Installer les dépendances
+   → Dans PowerShell, tapez : npm install
+   → Attendez la fin (1-2 minutes)
+
+ÉTAPE 5 : Démarrer le serveur
+   → Dans PowerShell, tapez : npm start
+   → Vous verrez : "Server running on http://localhost:3000"
+
+ÉTAPE 6 : Ouvrir le site
+   → Ouvrez votre navigateur
+   → Allez à : http://localhost:3000
+   → Pour l'admin : http://localhost:3000/admin
+   → Mot de passe : admin123
+
+
+🌐 POUR DÉPLOYER EN LIGNE (Railway - Le plus simple)
+───────────────────────────────────────────────────────────────
+
+1. Créer un compte GitHub : https://github.com
+2. Mettre le projet sur GitHub (voir GUIDE_COMPLET.md)
+3. Créer un compte Railway : https://railway.app
+4. Connecter GitHub à Railway
+5. Déployer automatiquement !
+
+
+📖 POUR PLUS DE DÉTAILS
+───────────────────────────────────────────────────────────────
+Lisez le fichier : GUIDE_COMPLET.md
+Il contient toutes les instructions détaillées étape par étape.
+
+
+❓ PROBLÈMES COURANTS
+───────────────────────────────────────────────────────────────
+
+"npm n'est pas reconnu" 
+→ Installez Node.js et redémarrez
+
+"Port 3000 already in use"
+→ Changez PORT=3001 dans le fichier .env
+
+Le fichier .env n'est pas reconnu
+→ Assurez-vous qu'il s'appelle exactement .env (avec le point)
+
+
+═══════════════════════════════════════════════════════════════
+
+

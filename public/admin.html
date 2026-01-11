@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel - CCO Hub</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div id="login-screen" class="login-screen">
+        <div class="login-container">
+            <h1>Admin Login</h1>
+            <form id="login-form">
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Login</button>
+                <div id="login-error" class="error-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <div id="admin-panel" class="admin-panel" style="display: none;">
+        <header class="admin-header">
+            <h1>Admin Panel</h1>
+            <div class="admin-actions">
+                <a href="/" target="_blank" class="btn btn-secondary">View Site</a>
+                <button id="logout-btn" class="btn btn-danger">Logout</button>
+            </div>
+        </header>
+
+        <main class="admin-main">
+            <div class="container">
+                <div class="admin-section">
+                    <h2>Header Settings</h2>
+                    <div class="form-group">
+                        <label for="header-title">Title</label>
+                        <input type="text" id="header-title" class="form-control">
+                    </div>
+                    <div class="form-group">
+                        <label for="header-subtitle">Subtitle</label>
+                        <input type="text" id="header-subtitle" class="form-control">
+                    </div>
+                </div>
+
+                <div class="admin-section" id="sections-container">
+                    <!-- Sections will be loaded dynamically -->
+                </div>
+
+                <div class="admin-actions-bottom">
+                    <button id="save-btn" class="btn btn-primary btn-large">Save Changes</button>
+                    <div id="save-message" class="save-message"></div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
+
